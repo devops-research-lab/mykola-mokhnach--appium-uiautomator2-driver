@@ -7,7 +7,7 @@
     "automated testing",
     "android"
   ],
-  "version": "2.45.0",
+  "version": "3.0.3",
   "bugs": {
     "url": "https://github.com/appium/appium-uiautomator2-driver/issues"
   },
@@ -57,9 +57,9 @@
   },
   "dependencies": {
     "appium-adb": "^12.0.0",
-    "appium-android-driver": "^8.4.0",
+    "appium-android-driver": "^9.0.3",
     "appium-chromedriver": "^5.6.28",
-    "appium-uiautomator2-server": "^6.0.7",
+    "appium-uiautomator2-server": "^7.0.1",
     "asyncbox": "^3.0.0",
     "axios": "^1.6.5",
     "bluebird": "^3.5.1",
@@ -117,7 +117,7 @@
     "sinon": "^17.0.0",
     "sinon-chai": "^3.7.0",
     "ts-node": "^10.9.1",
-    "typescript": "~5.2",
+    "typescript": "^5.4.2",
     "unzipper": "^0.x",
     "webdriverio": "^8.0.5",
     "xpath": "^0.x"

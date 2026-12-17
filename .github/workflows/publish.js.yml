@@ -1,10 +1,4 @@
 name: Release
-
-on:
-  workflow_dispatch:
-  push:
-    branches: [ master ]
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -19,10 +13,13 @@ jobs:
       name: Install dependencies
     - run: npm run test
       name: Run NPM Test
-    - run: |
-        rm -rf package-lock.json node_modules
+    - run: 'rm -rf package-lock.json node_modules
+
         # Remove dev and peer dependencies from node_modules
+
         npm prune --omit=dev --omit=peer --no-package-lock
+
+        '
       name: Remove dev dependencies and appium peer dependencies
     - run: npm shrinkwrap --omit=dev --omit=peer
       name: Create shrinkwrap
@@ -33,4 +30,5 @@ jobs:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
       name: Release
-
+'on':
+  workflow_dispatch: null

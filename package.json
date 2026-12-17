@@ -92,7 +92,7 @@
     "@types/sinon": "^17.0.0",
     "@types/sinon-chai": "^3.2.9",
     "@types/source-map-support": "^0.x",
-    "@types/teen_process": "^2.0.0",
+    "@types/teen_process": "^4.0.0",
     "@types/ws": "^8.5.4",
     "@typescript-eslint/eslint-plugin": "^6.9.0",
     "@typescript-eslint/parser": "^6.9.0",
